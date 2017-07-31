@@ -1,5 +1,5 @@
 Welcome to the LPP-beamer wiki!
 
-   1. [[INstall]]
+   1. [[Install]]
    2. [[Use]]
 
